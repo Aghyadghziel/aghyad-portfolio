@@ -31,7 +31,7 @@ export default function AiVideoCV() {
   const portfolioUrl = `${siteUrl}${aiVideoPath}`;
   const byGroup = Object.fromEntries(aiVideoGroups.map((group) => [group.id, group.videos]));
 
-  // Same order as the portfolio page: ads, anime, the contest film, then the rest.
+  // Same order as the portfolio page: ads, animation, the contest film, then the rest.
   const selected = [
     ...byGroup.ads
       .filter((video) => video.context.startsWith("Client"))
@@ -42,8 +42,8 @@ export default function AiVideoCV() {
       })),
     {
       name: "Goukaku, Wolfsmoke, I Walked, Hydraulic Uppercut",
-      kind: "Anime shorts · 1–1.5 min each",
-      summary: "Action and drama in a hand-drawn anime look, made for Higgsfield challenges.",
+      kind: "Animated shorts · 1–1.5 min each",
+      summary: "Action and drama in a hand-drawn animated style, made for Higgsfield challenges.",
     },
     {
       name: featuredFilm.title,

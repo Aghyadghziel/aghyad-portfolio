@@ -18,7 +18,7 @@ import styles from "./page.module.scss";
 
 const title = `AI video — ${person.name}`;
 const description =
-  "Short films, anime, ads and gameplay concepts written, directed, generated and edited by Aghyad Ghziel.";
+  "Short films, animation, ads and gameplay concepts written, directed, generated and edited by Aghyad Ghziel.";
 
 export async function generateMetadata() {
   return pageMetadata({
@@ -82,7 +82,7 @@ export default function AiVideoPage() {
         title="Films I made with AI."
         description={
           <>
-            Short films, anime, ads and game concepts. I write the story, plan the shots, build
+            Short films, animation, ads and game concepts. I write the story, plan the shots, build
             the characters, generate the footage, record the voice and cut it.
           </>
         }
@@ -101,7 +101,7 @@ export default function AiVideoPage() {
         </div>
       </Section>
 
-      {/* Order set by Aghyad: ads first, then anime, then the contest film. */}
+      {/* Order set by Aghyad: ads first, then animation, then the contest film. */}
       {aiVideoGroups.slice(0, 2).map((group) => (
         <GroupSection key={group.id} group={group} />
       ))}

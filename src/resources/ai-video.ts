@@ -131,10 +131,10 @@ export const aiVideoGroups: AiVideoGroup[] = [
     ],
   },
   {
-    id: "anime",
-    title: "Anime shorts",
+    id: "animation",
+    title: "Animated shorts",
     description:
-      "Four action and drama shorts in a hand-drawn anime look, with Japanese dialogue. Made for Higgsfield community challenges in December 2026.",
+      "Four action and drama shorts in a hand-drawn animated style, with Japanese dialogue. Made for Higgsfield community challenges in December 2026.",
     videos: [
       {
         slug: "goukaku",
@@ -288,7 +288,7 @@ export const aiCv = {
       role: "Higgsfield creator",
       bullets: [
         "Directed and edited Repeat After Her, a seven-minute wordless mystery for the Higgsfield Talent Contest.",
-        "Made four anime shorts (Goukaku, Wolfsmoke, I Walked, Hydraulic Uppercut) for Higgsfield community challenges.",
+        "Made four animated shorts (Goukaku, Wolfsmoke, I Walked, Hydraulic Uppercut) for Higgsfield community challenges.",
         "Built AI gameplay concept videos that present a game idea as footage from a real build.",
       ],
     },

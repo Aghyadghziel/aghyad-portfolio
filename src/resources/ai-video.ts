@@ -269,12 +269,12 @@ export const aiCv = {
   specialty:
     "AI films, ads and animation, end to end: story, shots, generation, voice, sound and edit.",
   profile:
-    "I make video with AI from the first idea to the final export: I write the script, plan every shot, build consistent characters and locations, generate the footage, record the voice, design the sound and cut it. Since October 2026 I have produced AI video for paying clients in Saudi Arabia and short films for Higgsfield contests. Before that I spent two years as a full-stack developer, including leading the front end of a platform for fine-tuning and deploying AI image and video models, and five years running a YouTube channel that grew to 49K subscribers.",
+    "I make video with AI from the first idea to the final export: I write the script, plan every shot, build consistent characters and locations, generate the footage, record the voice, design the sound and cut it. Since October 2026 I have produced AI video for paying clients in Saudi Arabia and short films for Higgsfield contests. Earlier, I ran my own YouTube channel for five years and grew it to 49K subscribers.",
   experience: [
     {
       company: "SIMA Studio",
       timeframe: "Jan 2026 — Present",
-      role: "Founder · AI Video and Web",
+      role: "Founder · AI Video",
       bullets: [
         "Since October 2026, lead the studio's AI video work for clients: a launch spot and social series for NASAQ (uniforms), ads for Lash Lines (beauty salon), and a monthly AI pet-documentary series for Aleef (vet clinic).",
         "Run the full pipeline: script and storyboard, character and location sheets for consistency, generation in Seedance and Kling, ElevenLabs voice timed to the cut, sound design, and the edit in After Effects.",
@@ -290,23 +290,6 @@ export const aiCv = {
         "Directed and edited Repeat After Her, a seven-minute wordless mystery for the Higgsfield Talent Contest.",
         "Made four anime shorts (Goukaku, Wolfsmoke, I Walked, Hydraulic Uppercut) for Higgsfield community challenges.",
         "Built AI gameplay concept videos that present a game idea as footage from a real build.",
-      ],
-    },
-    {
-      company: "Bagel Labs",
-      timeframe: "Jan 2024 — Aug 2025",
-      role: "Full-Stack Developer · Frontend Lead",
-      bullets: [
-        "Led the front end of a SaaS platform for fine-tuning and deploying AI image and video models, including Veo 3 and Flux.",
-        "Built the model deployment and fine-tuning workflows with real-time status, and the dataset upload pipeline on AWS.",
-      ],
-    },
-    {
-      company: "Alpha Factory",
-      timeframe: "Aug 2025 — Dec 2025",
-      role: "Full-Stack Developer",
-      bullets: [
-        "Built a platform connecting influencers with designers and video editors, including upload and storage for large video files.",
       ],
     },
     {

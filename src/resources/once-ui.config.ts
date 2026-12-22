@@ -27,6 +27,8 @@ const routes: RoutesConfig = {
   "/about": true,
   "/work": true,
   "/cv": true,
+  "/cv/ai-video": true,
+  "/ai-video": true,
   "/blog": false,
   "/gallery": false,
 };

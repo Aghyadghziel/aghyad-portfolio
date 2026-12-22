@@ -1,0 +1,181 @@
+/* Once UI ships `a:not(.button){color:...}`, which out-specifies a single
+   class, so anchor colour rules are doubled (.x.x), as on /cv. */
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  margin: -2rem 0 0;
+}
+
+.primary.primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.3s var(--ease-out);
+}
+
+.primary.primary:hover {
+  background: var(--accent-ink);
+}
+
+.secondary.secondary,
+.link.link {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  font-size: 0.95rem;
+}
+
+.primary.primary:focus-visible,
+.secondary.secondary:focus-visible,
+.link.link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- featured film ---------- */
+
+.featured {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: end;
+}
+
+.featuredText {
+  max-width: 40ch;
+}
+
+.featuredTitle {
+  font-family: var(--font-display);
+  font-size: var(--step-title);
+  line-height: 1.05;
+  margin: 0 0 0.75rem;
+}
+
+.featuredLogline {
+  margin: 1rem 0 1.25rem;
+  font-size: var(--step-lead);
+  line-height: 1.55;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+@media (min-width: 900px) {
+  .featured {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  }
+}
+
+/* ---------- grids ---------- */
+
+.grid {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 2.5vw, 2.5rem);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+@media (min-width: 700px) {
+  .grid_anime,
+  .grid_gameplay {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid_ads {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid_shots {
+    grid-template-columns: minmax(0, 18rem);
+  }
+}
+
+@media (min-width: 1100px) {
+  /* Two tall spots and the wide one fill the first row; the three portrait
+     studies fill the second. */
+  .grid_ads {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .grid_ads .card_wide {
+    grid-column: span 2;
+  }
+}
+
+/* ---------- cards ---------- */
+
+.card {
+  min-width: 0;
+}
+
+.cardText {
+  margin-top: 1rem;
+  max-width: 46ch;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.context {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  color: var(--mute);
+}
+
+.logline {
+  margin: 0.6rem 0 0.5rem;
+  color: var(--ink-2);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+/* ---------- tools ---------- */
+
+.tools {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 700px) {
+  .tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .tools {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.toolTitle {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.toolItems {
+  margin: 0;
+  color: var(--ink-2);
+  line-height: 1.6;
+}

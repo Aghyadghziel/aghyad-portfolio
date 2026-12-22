@@ -1,0 +1,137 @@
+/* The frame is a dark screen set into the paper page: the films are dark and
+   cinematic, and they read better on ink than floating on cream. */
+
+.frame {
+  position: relative;
+  width: 100%;
+  background: var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.scope {
+  aspect-ratio: 2176 / 928;
+}
+
+.wide {
+  aspect-ratio: 16 / 9;
+}
+
+.tall {
+  aspect-ratio: 9 / 16;
+}
+
+.portrait {
+  aspect-ratio: 3 / 4;
+}
+
+.media,
+.poster,
+.poster img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.media {
+  background: #000;
+  object-fit: contain;
+}
+
+.poster {
+  padding: 0;
+  margin: 0;
+  background: none;
+  cursor: pointer;
+  display: block;
+}
+
+.poster img {
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out), filter 0.4s var(--ease-out);
+}
+
+.poster:hover img {
+  transform: scale(1.02);
+  filter: brightness(0.92);
+}
+
+.poster:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* A plain triangle in a ring: the shape everyone already reads as "play". */
+.play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3.5rem;
+  height: 3.5rem;
+  translate: -50% -50%;
+  border-radius: 50%;
+  border: 1px solid rgb(243 239 231 / 0.7);
+  background: rgb(23 22 19 / 0.35);
+  backdrop-filter: blur(4px);
+  transition: background 0.3s var(--ease-out), scale 0.3s var(--ease-out);
+}
+
+.play::after {
+  content: "";
+  position: absolute;
+  left: 54%;
+  top: 50%;
+  translate: -50% -50%;
+  border-style: solid;
+  border-width: 0.55rem 0 0.55rem 0.9rem;
+  border-color: transparent transparent transparent var(--paper);
+}
+
+.poster:hover .play {
+  background: var(--accent);
+  scale: 1.06;
+}
+
+.large .play {
+  width: 5rem;
+  height: 5rem;
+}
+
+.large .play::after {
+  border-width: 0.8rem 0 0.8rem 1.3rem;
+}
+
+.length {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--paper);
+  background: rgb(23 22 19 / 0.6);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.2rem;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poster img,
+  .play {
+    transition: none;
+  }
+
+  .poster:hover img {
+    transform: none;
+  }
+}

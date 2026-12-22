@@ -21,6 +21,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: "About", href: "/#about", id: "about" },
   { label: "Experience", href: "/#experience", id: "experience" },
   { label: "Projects", href: "/#projects", id: "projects" },
+  { label: "AI video", href: "/ai-video", id: "ai-video" },
   { label: "Contact", href: "/#contact", id: "contact" },
 ];
 
@@ -141,6 +142,7 @@ export function SiteNav() {
     // The section links point at home anchors, so match on the route instead.
     if (pathname.startsWith("/about")) return item.id === "about";
     if (pathname.startsWith("/work")) return item.id === "projects";
+    if (pathname.startsWith("/ai-video")) return item.id === "ai-video";
     return false;
   };
 

@@ -69,7 +69,7 @@ const social: Social = [
 
 const home: Home = {
   path: "/",
-  image: "/images/og/card.jpg",
+  image: "/images/og/card-emerald.jpg",
   label: "Home",
   title: `${person.name} — Full-Stack Developer`,
   description:

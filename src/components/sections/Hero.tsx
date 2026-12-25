@@ -82,7 +82,7 @@ export function Hero() {
 
           <Reveal variant="mask" delay={0.2} className={styles.portraitWrap}>
             <Portrait
-              src="/images/portrait.jpg"
+              src="/images/portrait-emerald.jpg"
               alt={`Portrait of ${person.name}`}
               caption={[person.name, `Riyadh, ${new Date().getFullYear()}`]}
             />

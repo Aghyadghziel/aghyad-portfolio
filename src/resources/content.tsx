@@ -7,7 +7,7 @@ const person: Person = {
   /** The one title. Used verbatim in the hero, page title, footer, About and
       structured data — and it must match the GitHub bio and LinkedIn headline. */
   role: "Full-Stack Developer",
-  avatar: "/images/avatar.jpg",
+  avatar: "/images/avatar-emerald.jpg",
   email: "aghyadghziel@gmail.com",
   location: "Asia/Riyadh", // IANA time zone identifier
   languages: ["Arabic", "English", "Russian"],
